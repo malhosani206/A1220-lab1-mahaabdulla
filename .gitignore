@@ -1,0 +1,5 @@
+.venv/
+receipts/
+docs/
+__pycache__/
+*.pyc
